@@ -1,0 +1,27 @@
+{
+  "canisters": {
+    "dragoncoin_backend": {
+      "candid": "src/dragoncoin_backend/dragoncoin_backend.did",
+      "package": "dragoncoin_backend",
+      "type": "rust"
+    },
+    "dragoncoin_frontend": {
+      "dependencies": [
+        "dragoncoin_backend"
+      ],
+      "source": [
+        "src/dragoncoin_frontend/dist"
+      ],
+      "type": "assets",
+      "workspace": "dragoncoin_frontend"
+    }
+  },
+  "defaults": {
+    "build": {
+      "args": "",
+      "packtool": ""
+    }
+  },
+  "output_env_file": ".env",
+  "version": 1
+}
